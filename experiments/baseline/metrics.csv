@@ -1,0 +1,3 @@
+model,mae,rmse,mape,anomaly_f1,threshold
+moving_average,2.7268,3.5,0.09,0.6667,6.0181
+trend_seasonal,3.3247,3.7195,0.1152,1.0,5.8263

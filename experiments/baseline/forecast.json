@@ -1,0 +1,366 @@
+{
+  "moving_average": [
+    {
+      "t": 90,
+      "actual": 23.839,
+      "pred": 26.8026,
+      "is_anomaly": 0
+    },
+    {
+      "t": 91,
+      "actual": 27.4839,
+      "pred": 27.1259,
+      "is_anomaly": 0
+    },
+    {
+      "t": 92,
+      "actual": 30.5637,
+      "pred": 27.2068,
+      "is_anomaly": 0
+    },
+    {
+      "t": 93,
+      "actual": 30.7277,
+      "pred": 26.9382,
+      "is_anomaly": 0
+    },
+    {
+      "t": 94,
+      "actual": 28.3402,
+      "pred": 26.3453,
+      "is_anomaly": 0
+    },
+    {
+      "t": 95,
+      "actual": 25.892,
+      "pred": 26.0384,
+      "is_anomaly": 0
+    },
+    {
+      "t": 96,
+      "actual": 25.0615,
+      "pred": 26.2058,
+      "is_anomaly": 0
+    },
+    {
+      "t": 97,
+      "actual": 25.0702,
+      "pred": 26.6662,
+      "is_anomaly": 0
+    },
+    {
+      "t": 98,
+      "actual": 36.5937,
+      "pred": 26.6467,
+      "is_anomaly": 1
+    },
+    {
+      "t": 99,
+      "actual": 31.2337,
+      "pred": 26.5782,
+      "is_anomaly": 0
+    },
+    {
+      "t": 100,
+      "actual": 30.6306,
+      "pred": 26.4884,
+      "is_anomaly": 0
+    },
+    {
+      "t": 101,
+      "actual": 29.9517,
+      "pred": 26.4241,
+      "is_anomaly": 0
+    },
+    {
+      "t": 102,
+      "actual": 26.9321,
+      "pred": 26.4354,
+      "is_anomaly": 0
+    },
+    {
+      "t": 103,
+      "actual": 24.8869,
+      "pred": 26.4921,
+      "is_anomaly": 0
+    },
+    {
+      "t": 104,
+      "actual": 25.2105,
+      "pred": 26.533,
+      "is_anomaly": 0
+    },
+    {
+      "t": 105,
+      "actual": 28.6255,
+      "pred": 26.514,
+      "is_anomaly": 0
+    },
+    {
+      "t": 106,
+      "actual": 30.5949,
+      "pred": 26.495,
+      "is_anomaly": 0
+    },
+    {
+      "t": 107,
+      "actual": 31.8679,
+      "pred": 26.4831,
+      "is_anomaly": 0
+    },
+    {
+      "t": 108,
+      "actual": 30.0846,
+      "pred": 26.4824,
+      "is_anomaly": 0
+    },
+    {
+      "t": 109,
+      "actual": 27.9275,
+      "pred": 26.4907,
+      "is_anomaly": 0
+    },
+    {
+      "t": 110,
+      "actual": 25.9891,
+      "pred": 26.4986,
+      "is_anomaly": 0
+    },
+    {
+      "t": 111,
+      "actual": 25.765,
+      "pred": 26.4996,
+      "is_anomaly": 0
+    },
+    {
+      "t": 112,
+      "actual": 28.9609,
+      "pred": 26.4948,
+      "is_anomaly": 0
+    },
+    {
+      "t": 113,
+      "actual": 31.2623,
+      "pred": 26.492,
+      "is_anomaly": 0
+    },
+    {
+      "t": 114,
+      "actual": 33.1925,
+      "pred": 26.4916,
+      "is_anomaly": 0
+    },
+    {
+      "t": 115,
+      "actual": 31.3114,
+      "pred": 26.4928,
+      "is_anomaly": 0
+    },
+    {
+      "t": 116,
+      "actual": 27.4389,
+      "pred": 26.4943,
+      "is_anomaly": 0
+    },
+    {
+      "t": 117,
+      "actual": 26.1701,
+      "pred": 26.4948,
+      "is_anomaly": 0
+    },
+    {
+      "t": 118,
+      "actual": 26.8779,
+      "pred": 26.4943,
+      "is_anomaly": 0
+    },
+    {
+      "t": 119,
+      "actual": 28.9645,
+      "pred": 26.4935,
+      "is_anomaly": 0
+    }
+  ],
+  "trend_seasonal": [
+    {
+      "t": 90,
+      "actual": 23.839,
+      "pred": 21.6496,
+      "is_anomaly": 0
+    },
+    {
+      "t": 91,
+      "actual": 27.4839,
+      "pred": 24.817,
+      "is_anomaly": 0
+    },
+    {
+      "t": 92,
+      "actual": 30.5637,
+      "pred": 27.6866,
+      "is_anomaly": 0
+    },
+    {
+      "t": 93,
+      "actual": 30.7277,
+      "pred": 28.3233,
+      "is_anomaly": 0
+    },
+    {
+      "t": 94,
+      "actual": 28.3402,
+      "pred": 27.2011,
+      "is_anomaly": 0
+    },
+    {
+      "t": 95,
+      "actual": 25.892,
+      "pred": 23.6896,
+      "is_anomaly": 0
+    },
+    {
+      "t": 96,
+      "actual": 25.0615,
+      "pred": 21.7306,
+      "is_anomaly": 0
+    },
+    {
+      "t": 97,
+      "actual": 25.0702,
+      "pred": 21.8666,
+      "is_anomaly": 0
+    },
+    {
+      "t": 98,
+      "actual": 36.5937,
+      "pred": 25.0341,
+      "is_anomaly": 1
+    },
+    {
+      "t": 99,
+      "actual": 31.2337,
+      "pred": 27.9037,
+      "is_anomaly": 0
+    },
+    {
+      "t": 100,
+      "actual": 30.6306,
+      "pred": 28.5403,
+      "is_anomaly": 0
+    },
+    {
+      "t": 101,
+      "actual": 29.9517,
+      "pred": 27.4181,
+      "is_anomaly": 0
+    },
+    {
+      "t": 102,
+      "actual": 26.9321,
+      "pred": 23.9066,
+      "is_anomaly": 0
+    },
+    {
+      "t": 103,
+      "actual": 24.8869,
+      "pred": 21.9476,
+      "is_anomaly": 0
+    },
+    {
+      "t": 104,
+      "actual": 25.2105,
+      "pred": 22.0837,
+      "is_anomaly": 0
+    },
+    {
+      "t": 105,
+      "actual": 28.6255,
+      "pred": 25.2511,
+      "is_anomaly": 0
+    },
+    {
+      "t": 106,
+      "actual": 30.5949,
+      "pred": 28.1208,
+      "is_anomaly": 0
+    },
+    {
+      "t": 107,
+      "actual": 31.8679,
+      "pred": 28.7574,
+      "is_anomaly": 0
+    },
+    {
+      "t": 108,
+      "actual": 30.0846,
+      "pred": 27.6352,
+      "is_anomaly": 0
+    },
+    {
+      "t": 109,
+      "actual": 27.9275,
+      "pred": 24.1237,
+      "is_anomaly": 0
+    },
+    {
+      "t": 110,
+      "actual": 25.9891,
+      "pred": 22.1647,
+      "is_anomaly": 0
+    },
+    {
+      "t": 111,
+      "actual": 25.765,
+      "pred": 22.3008,
+      "is_anomaly": 0
+    },
+    {
+      "t": 112,
+      "actual": 28.9609,
+      "pred": 25.4682,
+      "is_anomaly": 0
+    },
+    {
+      "t": 113,
+      "actual": 31.2623,
+      "pred": 28.3378,
+      "is_anomaly": 0
+    },
+    {
+      "t": 114,
+      "actual": 33.1925,
+      "pred": 28.9745,
+      "is_anomaly": 0
+    },
+    {
+      "t": 115,
+      "actual": 31.3114,
+      "pred": 27.8523,
+      "is_anomaly": 0
+    },
+    {
+      "t": 116,
+      "actual": 27.4389,
+      "pred": 24.3408,
+      "is_anomaly": 0
+    },
+    {
+      "t": 117,
+      "actual": 26.1701,
+      "pred": 22.3818,
+      "is_anomaly": 0
+    },
+    {
+      "t": 118,
+      "actual": 26.8779,
+      "pred": 22.5179,
+      "is_anomaly": 0
+    },
+    {
+      "t": 119,
+      "actual": 28.9645,
+      "pred": 25.6853,
+      "is_anomaly": 0
+    }
+  ]
+}

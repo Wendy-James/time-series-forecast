@@ -1,0 +1,16 @@
+[project]
+name = "time-series-forecast"
+version = "0.1.0"
+description = "Time-series forecasting and anomaly detection lab with trend/seasonality baselines and reproducible metrics."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Wendy-James" }]
+dependencies = []
+
+[project.scripts]
+ts-forecast = "time_series_forecast.cli:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
